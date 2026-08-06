@@ -1,27 +1,25 @@
 :root {
     --bg: #050816;
-    --card: rgba(255,255,255,.08);
-    --text: #f5f5f7;
-    --muted: #a1a1aa;
+    --text: #f5f7ff;
+    --muted: #a7aec4;
     --purple: #8b5cf6;
     --blue: #38bdf8;
 }
 
 
 * {
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 
 html {
-    scroll-behavior:smooth;
+    scroll-behavior: smooth;
 }
 
 
 body {
-
     background:
     radial-gradient(
         circle at 20% 10%,
@@ -33,19 +31,20 @@ body {
         rgba(56,189,248,.25),
         transparent 35%
     ),
-    #050816;
+    var(--bg);
 
-    color:var(--text);
+    color: var(--text);
 
     font-family:
-    Inter,
+    "Inter",
     "Microsoft YaHei",
     sans-serif;
 
+    line-height: 1.7;
 }
 
 
-/* 星空层 */
+/* 星空 */
 
 body::before {
 
@@ -64,30 +63,11 @@ body::before {
     background-size:
     80px 80px;
 
-    opacity:.12;
+    opacity:.15;
 
-    animation:
-    starMove 30s linear infinite;
-
-    pointer-events:none;
+    z-index:-1;
 
 }
-
-
-@keyframes starMove {
-
-    from {
-        transform:translateY(0);
-    }
-
-    to {
-        transform:translateY(-300px);
-    }
-
-}
-
-
-
 
 
 /* 导航 */
@@ -102,8 +82,7 @@ nav {
 
     width:100%;
 
-    padding:
-    28px 8%;
+    padding:25px 8%;
 
     display:flex;
 
@@ -112,20 +91,18 @@ nav {
     align-items:center;
 
     background:
-    rgba(5,8,22,.55);
+    rgba(5,8,22,.7);
 
-    backdrop-filter:
-    blur(20px);
+    backdrop-filter:blur(20px);
 
     z-index:10;
 
 }
 
 
-
 .logo {
 
-    font-size:26px;
+    font-size:24px;
 
     font-weight:800;
 
@@ -134,19 +111,17 @@ nav {
 }
 
 
-
 nav a {
 
-    color:#aaa;
+    color:#b8bfd5;
 
     text-decoration:none;
 
-    margin-left:35px;
+    margin-left:30px;
 
     transition:.3s;
 
 }
-
 
 
 nav a:hover {
@@ -154,8 +129,6 @@ nav a:hover {
     color:white;
 
 }
-
-
 
 
 
@@ -178,24 +151,22 @@ nav a:hover {
 }
 
 
-
 .hero h1 {
 
     font-size:
     clamp(60px,10vw,120px);
 
-    letter-spacing:12px;
+    letter-spacing:10px;
 
     font-weight:900;
 
 
     background:
-
     linear-gradient(
         90deg,
-        #ffffff,
-        #a78bfa,
-        #38bdf8
+        white,
+        #b8a7ff,
+        #5ee7ff
     );
 
 
@@ -203,232 +174,139 @@ nav a:hover {
 
     color:transparent;
 
-
-    animation:
-    titleGlow 4s infinite alternate;
-
 }
-
-
-
-
-@keyframes titleGlow {
-
-    from {
-
-        filter:
-        drop-shadow(
-        0 0 15px #8b5cf6
-        );
-
-    }
-
-
-    to {
-
-        filter:
-        drop-shadow(
-        0 0 45px #38bdf8
-        );
-
-    }
-
-}
-
 
 
 .hero h2 {
 
     margin-top:30px;
 
-    font-size:30px;
+    font-size:28px;
 
-    font-weight:400;
-
-    color:#ddd;
+    color:white;
 
 }
-
 
 
 .hero p {
 
-    margin-top:25px;
+    margin-top:20px;
 
     font-size:18px;
 
-    color:#999;
+    color:var(--muted);
 
 }
 
 
 
-
-
 /* 按钮 */
+
+.buttons {
+
+    margin-top:40px;
+
+}
 
 
 .btn {
 
     display:inline-block;
 
-    margin:40px 10px;
+    margin:10px;
 
-    padding:
-    16px 40px;
-
+    padding:15px 35px;
 
     border-radius:50px;
 
-    text-decoration:none;
+    background:
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
 
     color:white;
 
+    text-decoration:none;
 
-    background:
-
-    linear-gradient(
-        135deg,
-        #8b5cf6,
-        #2563eb
-    );
-
-
-    transition:.35s;
+    transition:.3s;
 
 }
-
 
 
 .btn:hover {
 
-    transform:
-    translateY(-8px)
-    scale(1.05);
-
-
-    box-shadow:
-    0 20px 50px
-    rgba(139,92,246,.45);
+    transform:translateY(-5px);
 
 }
 
 
 
-
-
-/* 内容区 */
-
+/* 内容 */
 
 section {
 
-    padding:
-    120px 10%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:100px 30px;
 
 }
-
 
 
 .title {
 
     text-align:center;
 
-    font-size:52px;
+    font-size:48px;
 
-    margin-bottom:70px;
-
-    letter-spacing:3px;
+    margin-bottom:60px;
 
 }
-
-
 
 
 
 /* 卡片 */
 
-
 .card {
 
     background:
-
-    linear-gradient(
-        145deg,
-        rgba(255,255,255,.12),
-        rgba(255,255,255,.04)
-    );
-
+    rgba(255,255,255,.08);
 
     border:
+    1px solid rgba(255,255,255,.12);
 
-    1px solid
-    rgba(255,255,255,.15);
-
-
-    border-radius:28px;
-
+    border-radius:25px;
 
     padding:40px;
 
-
-    backdrop-filter:
-    blur(18px);
-
-
-    transition:.5s;
-
+    backdrop-filter:blur(15px);
 
 }
-
-
-
-.card:hover {
-
-
-    transform:
-    translateY(-15px);
-
-
-    border-color:
-    rgba(139,92,246,.7);
-
-
-    box-shadow:
-
-    0 30px 80px
-    rgba(0,0,0,.5);
-
-
-}
-
 
 
 .card h3 {
 
     font-size:28px;
 
-    margin-bottom:20px;
+    margin-bottom:15px;
 
 }
-
 
 
 .card p {
 
-    color:#bbb;
+    color:#c3c8d8;
 
     font-size:18px;
-
-    line-height:1.8;
 
 }
 
 
 
-
-
 /* 网格 */
-
 
 .grid {
 
@@ -436,10 +314,9 @@ section {
 
     grid-template-columns:
     repeat(
-    auto-fit,
-    minmax(260px,1fr)
+        auto-fit,
+        minmax(260px,1fr)
     );
-
 
     gap:30px;
 
@@ -447,13 +324,13 @@ section {
 
 
 
-
+/* Footer */
 
 footer {
 
-    padding:60px;
-
     text-align:center;
+
+    padding:60px;
 
     color:#777;
 
@@ -464,37 +341,18 @@ footer {
 
 @media(max-width:700px){
 
-
-nav {
-
-    padding:20px;
-
-}
+    nav a{
+        display:none;
+    }
 
 
-nav a {
-
-    display:none;
-
-}
+    .hero h1{
+        font-size:55px;
+    }
 
 
-
-.hero h1 {
-
-    font-size:55px;
-
-    letter-spacing:5px;
-
-}
-
-
-
-.title {
-
-    font-size:38px;
-
-}
-
+    .title{
+        font-size:36px;
+    }
 
 }
