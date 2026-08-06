@@ -451,3 +451,22 @@ section {
     color:#94a3b8;
 
 }
+nav {
+    flex-wrap: nowrap;
+}
+
+
+.logo {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+.nav-links {
+    flex-wrap: nowrap;
+}
+
+
+.nav-links a {
+    white-space: nowrap;
+}
