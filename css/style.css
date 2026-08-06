@@ -500,6 +500,187 @@ footer {
 
 
 .poster-info p {
+    /* =========================
+   Navigation Upgrade
+========================= */
+
+
+.nav-links {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+}
+
+
+.nav-links a {
+
+    color:#c8cbe0;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    letter-spacing:1px;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+
+.nav-links a::after {
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #8b5cf6,
+        #38bdf8
+    );
+
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover {
+
+    color:white;
+
+}
+
+
+.nav-links a:hover::after {
+
+    width:100%;
+
+}
+
+
+
+/* =========================
+   Hero Upgrade
+========================= */
+
+
+.hero-content {
+
+    animation:
+    heroFade 1.5s ease;
+
+}
+
+
+@keyframes heroFade {
+
+    from {
+
+        opacity:0;
+
+        transform:
+        translateY(40px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+
+
+.hero h2 {
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    font-size:24px;
+
+    color:#d8dcff;
+
+}
+
+
+
+.hero p {
+
+    max-width:760px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+
+
+.hero::before {
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(139,92,246,.35),
+        transparent 70%
+    );
+
+    filter:blur(40px);
+
+    z-index:-1;
+
+}
+
+
+/* 按钮电影感 */
+
+.btn {
+
+    border:
+    1px solid rgba(255,255,255,.2);
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+.btn:first-child {
+
+    box-shadow:
+    0 0 40px
+    rgba(139,92,246,.35);
+
+}
 
     color:#b8bfd5;
 
