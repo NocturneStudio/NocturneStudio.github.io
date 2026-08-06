@@ -359,3 +359,150 @@ footer {
     }
 
 }
+/* Works Poster */
+
+.poster-grid {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(280px,1fr)
+    );
+
+    gap:40px;
+
+}
+
+
+
+.poster-card {
+
+    background:
+    rgba(255,255,255,.06);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    border:
+    1px solid rgba(255,255,255,.15);
+
+    transition:.5s;
+
+}
+
+
+
+.poster-card:hover {
+
+    transform:
+    translateY(-15px);
+
+    box-shadow:
+    0 30px 80px
+    rgba(139,92,246,.35);
+
+}
+
+
+
+
+.poster-image {
+
+    height:420px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #1e1b4b,
+        #0f172a
+    );
+
+}
+
+
+
+.poster-text {
+
+    font-size:42px;
+
+    font-weight:900;
+
+    letter-spacing:8px;
+
+    color:white;
+
+}
+
+
+
+.garden {
+
+    background:
+    linear-gradient(
+        135deg,
+        #312e81,
+        #581c87
+    );
+
+}
+
+
+.character {
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f766e,
+        #164e63
+    );
+
+}
+
+
+.cinema {
+
+    background:
+    linear-gradient(
+        135deg,
+        #111827,
+        #1e40af
+    );
+
+}
+
+
+
+.poster-info {
+
+    padding:30px;
+
+}
+
+
+.poster-info h3 {
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+
+.poster-info p {
+
+    color:#b8bfd5;
+
+    line-height:1.8;
+
+}
