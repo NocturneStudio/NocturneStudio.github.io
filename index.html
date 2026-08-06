@@ -1,0 +1,398 @@
+   <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nocturne Studio</title>
+
+<meta name="description" content="Nocturne Studio - AI Creative Studio">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050816;
+    color: #f5f5f5;
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        "Microsoft YaHei",
+        sans-serif;
+    overflow-x: hidden;
+}
+
+/* 星空背景 */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(120,80,255,.25), transparent 35%),
+        radial-gradient(circle at 80% 30%, rgba(0,180,255,.18), transparent 35%),
+        radial-gradient(circle at 50% 80%, rgba(255,80,180,.12), transparent 40%);
+    z-index: -2;
+}
+
+
+/* 顶部导航 */
+
+nav {
+    position: fixed;
+    top:0;
+    width:100%;
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter: blur(12px);
+    background:rgba(5,8,22,.45);
+}
+
+.logo {
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+nav a {
+    color:#aaa;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+nav a:hover {
+    color:white;
+}
+
+
+/* 首屏 */
+
+.hero {
+
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+.hero h1 {
+
+    font-size:80px;
+    letter-spacing:8px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #fff,
+        #9c8cff,
+        #5ee7ff
+    );
+
+    -webkit-background-clip:text;
+    color:transparent;
+
+}
+
+
+.hero h2 {
+
+    margin-top:25px;
+    font-size:28px;
+    font-weight:400;
+    color:#bbb;
+
+}
+
+
+.hero p {
+
+    margin-top:20px;
+    color:#888;
+    font-size:18px;
+
+}
+
+
+.buttons {
+
+    margin-top:40px;
+
+}
+
+
+.btn {
+
+    display:inline-block;
+    padding:15px 35px;
+    margin:10px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        #8b5cf6,
+        #2563eb
+    );
+
+    transition:.3s;
+
+}
+
+
+.btn:hover {
+
+    transform:translateY(-5px);
+
+}
+
+
+/* 内容区域 */
+
+section {
+
+    padding:100px 10%;
+
+}
+
+
+.title {
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+
+.card {
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin:20px;
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+.grid {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+}
+
+
+footer {
+
+    text-align:center;
+
+    padding:50px;
+
+    color:#666;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<div class="logo">
+NOCTURNE STUDIO
+</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#works">Works</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+
+<div class="hero">
+
+<div>
+
+<h1>
+Nocturne Studio
+</h1>
+
+
+<h2>
+AI Creative Studio
+</h2>
+
+
+<p>
+Stories · Animation · Digital Art
+</p>
+
+
+<div class="buttons">
+
+<a class="btn" href="#works">
+Explore Works
+</a>
+
+
+<a class="btn" href="#about">
+About Us
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<section id="about">
+
+<h2 class="title">
+Vision
+</h2>
+
+
+<div class="card">
+
+<h3>
+创造未来影像
+</h3>
+
+<p>
+Nocturne Studio 探索人工智能与故事艺术的结合，
+创造属于新时代的动画、漫剧与数字体验。
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<section id="works">
+
+<h2 class="title">
+Featured Works
+</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h3>
+AI Manga Project
+</h3>
+
+<p>
+AI 漫剧实验作品，即将上线。
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Digital Stories
+</h3>
+
+<p>
+探索未来叙事方式。
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+Creative Lab
+</h3>
+
+<p>
+AI 工具与视觉实验。
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<section id="contact">
+
+<h2 class="title">
+Contact
+</h2>
+
+
+<div class="card">
+
+<p>
+GitHub:
+NocturneStudio
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+© 2026 Nocturne Studio
+
+</footer>
+
+
+</body>
+
+</html>
