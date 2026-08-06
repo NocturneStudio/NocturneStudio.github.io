@@ -261,6 +261,190 @@ section {
 footer {
 
     text-align:center;
+    /* =========================
+   v9.1 Layout Polish
+========================= */
+
+
+/* Logo 不换行 */
+
+.logo {
+
+    white-space: nowrap;
+
+    font-size:24px;
+
+    letter-spacing:6px;
+
+}
+
+
+
+/* 导航优化 */
+
+nav {
+
+    height:80px;
+
+    padding:0 6%;
+
+}
+
+
+.nav-links {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:45px;
+
+}
+
+
+.nav-links a {
+
+    font-size:15px;
+
+    letter-spacing:2px;
+
+    color:#cbd5e1;
+
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover {
+
+    color:white;
+
+}
+
+
+
+
+/* Hero 调整 */
+
+.hero {
+
+    min-height:85vh;
+
+}
+
+
+.hero h1 {
+
+    font-size:
+    clamp(60px,8vw,100px);
+
+    letter-spacing:12px;
+
+}
+
+
+
+.hero h2 {
+
+    font-size:26px;
+
+    letter-spacing:4px;
+
+}
+
+
+
+
+
+/* 内容间距 */
+
+section {
+
+    padding:70px 30px;
+
+}
+
+
+
+.title {
+
+    font-size:46px;
+
+    letter-spacing:2px;
+
+    margin-bottom:45px;
+
+}
+
+
+
+
+/* 卡片优化 */
+
+
+.card {
+
+    background:
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.12),
+        rgba(255,255,255,.04)
+    );
+
+
+    border:
+
+    1px solid rgba(255,255,255,.12);
+
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.15);
+
+}
+
+
+
+.card:hover {
+
+    transform:
+    translateY(-8px);
+
+    transition:.35s;
+
+}
+
+
+
+/* 手机适配 */
+
+@media(max-width:700px){
+
+
+.logo {
+
+    font-size:20px;
+
+}
+
+
+.nav-links {
+
+    gap:15px;
+
+}
+
+
+.hero h1 {
+
+    letter-spacing:5px;
+
+}
+
+
+
+}
 
     padding:50px;
 
