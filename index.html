@@ -1,227 +1,15 @@
-   <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Nocturne Studio</title>
-   <link rel="stylesheet" href="css/style.css">
+<title>Nocturne Studio | AI Creative Studio</title>
 
-<meta name="description" content="Nocturne Studio - AI Creative Studio">
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background: #050816;
-    color: #f5f5f5;
-    font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        "Microsoft YaHei",
-        sans-serif;
-    overflow-x: hidden;
-}
-
-/* 星空背景 */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background:
-        radial-gradient(circle at 20% 20%, rgba(120,80,255,.25), transparent 35%),
-        radial-gradient(circle at 80% 30%, rgba(0,180,255,.18), transparent 35%),
-        radial-gradient(circle at 50% 80%, rgba(255,80,180,.12), transparent 40%);
-    z-index: -2;
-}
-
-
-/* 顶部导航 */
-
-nav {
-    position: fixed;
-    top:0;
-    width:100%;
-    padding:25px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    backdrop-filter: blur(12px);
-    background:rgba(5,8,22,.45);
-}
-
-.logo {
-    font-size:24px;
-    font-weight:700;
-    letter-spacing:2px;
-}
-
-nav a {
-    color:#aaa;
-    text-decoration:none;
-    margin-left:25px;
-}
-
-nav a:hover {
-    color:white;
-}
-
-
-/* 首屏 */
-
-.hero {
-
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:20px;
-
-}
-
-
-.hero h1 {
-
-    font-size:80px;
-    letter-spacing:8px;
-
-    background:
-    linear-gradient(
-        90deg,
-        #fff,
-        #9c8cff,
-        #5ee7ff
-    );
-
-    -webkit-background-clip:text;
-    color:transparent;
-
-}
-
-
-.hero h2 {
-
-    margin-top:25px;
-    font-size:28px;
-    font-weight:400;
-    color:#bbb;
-
-}
-
-
-.hero p {
-
-    margin-top:20px;
-    color:#888;
-    font-size:18px;
-
-}
-
-
-.buttons {
-
-    margin-top:40px;
-
-}
-
-
-.btn {
-
-    display:inline-block;
-    padding:15px 35px;
-    margin:10px;
-
-    border-radius:50px;
-
-    text-decoration:none;
-
-    color:white;
-
-    background:
-    linear-gradient(
-        135deg,
-        #8b5cf6,
-        #2563eb
-    );
-
-    transition:.3s;
-
-}
-
-
-.btn:hover {
-
-    transform:translateY(-5px);
-
-}
-
-
-/* 内容区域 */
-
-section {
-
-    padding:100px 10%;
-
-}
-
-
-.title {
-
-    text-align:center;
-
-    font-size:40px;
-
-    margin-bottom:50px;
-
-}
-
-
-.card {
-
-    background:
-    rgba(255,255,255,.06);
-
-    border:1px solid rgba(255,255,255,.1);
-
-    border-radius:20px;
-
-    padding:35px;
-
-    margin:20px;
-
-    backdrop-filter:blur(10px);
-
-}
-
-
-.grid {
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(auto-fit,minmax(250px,1fr));
-
-}
-
-
-footer {
-
-    text-align:center;
-
-    padding:50px;
-
-    color:#666;
-
-}
-
-</style>
+<link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -235,19 +23,38 @@ footer {
 NOCTURNE STUDIO
 </div>
 
+
 <div>
-<a href="#about">About</a>
-<a href="#works">Works</a>
-<a href="#contact">Contact</a>
+
+<a href="#universe">
+Universe
+</a>
+
+<a href="#works">
+Works
+</a>
+
+<a href="#lab">
+AI Lab
+</a>
+
+<a href="#contact">
+Contact
+</a>
+
 </div>
+
 
 </nav>
 
 
 
-<div class="hero">
+
+<section class="hero">
+
 
 <div>
+
 
 <h1>
 Nocturne Studio
@@ -255,52 +62,31 @@ Nocturne Studio
 
 
 <h2>
-AI Creative Studio
+AI FILM · AI MANGA · DIGITAL STORY
 </h2>
 
 
 <p>
-Stories · Animation · Digital Art
+探索人工智能与故事艺术的交汇，
+创造属于未来的影像世界。
 </p>
+
 
 
 <div class="buttons">
 
 <a class="btn" href="#works">
-Explore Works
+Explore Universe
 </a>
 
 
-<a class="btn" href="#about">
-About Us
+<a class="btn" href="#contact">
+Join Studio
 </a>
 
-</div>
-
 
 </div>
 
-</div>
-
-
-
-<section id="about">
-
-<h2 class="title">
-Vision
-</h2>
-
-
-<div class="card">
-
-<h3>
-创造未来影像
-</h3>
-
-<p>
-Nocturne Studio 探索人工智能与故事艺术的结合，
-创造属于新时代的动画、漫剧与数字体验。
-</p>
 
 </div>
 
@@ -309,11 +95,124 @@ Nocturne Studio 探索人工智能与故事艺术的结合，
 
 
 
+
+
+<section id="universe">
+
+
+<h2 class="title">
+Nocturne Universe
+</h2>
+
+
+
+<div class="card">
+
+
+<h3>
+夜曲宇宙
+</h3>
+
+
+<p>
+
+一个由 AI、动画、角色与故事共同构建的原创世界。
+
+这里将诞生：
+
+<br><br>
+
+角色 · 漫剧 · 短片 · 数字艺术
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
 <section id="works">
+
 
 <h2 class="title">
 Featured Works
 </h2>
+
+
+
+<div class="grid">
+
+
+
+<div class="card">
+
+<h3>
+01 · 夜曲花园
+</h3>
+
+<p>
+Nocturne Garden
+
+AI 漫剧世界观企划。
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+02 · Character Lab
+</h3>
+
+
+<p>
+AI角色设计与视觉实验。
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+03 · Future Cinema
+</h3>
+
+
+<p>
+AI短片与未来影像探索。
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+<section id="lab">
+
+
+<h2 class="title">
+AI Creative Pipeline
+</h2>
+
 
 
 <div class="grid">
@@ -322,11 +221,12 @@ Featured Works
 <div class="card">
 
 <h3>
-AI Manga Project
+01 · Story
 </h3>
 
 <p>
-AI 漫剧实验作品，即将上线。
+故事构思、世界观设计、
+角色背景与剧本开发。
 </p>
 
 </div>
@@ -336,24 +236,27 @@ AI 漫剧实验作品，即将上线。
 <div class="card">
 
 <h3>
-Digital Stories
+02 · Visual
 </h3>
 
 <p>
-探索未来叙事方式。
+AI绘画、角色生成、
+场景设计与视觉探索。
 </p>
 
 </div>
 
 
+
 <div class="card">
 
 <h3>
-Creative Lab
+03 · Motion
 </h3>
 
 <p>
-AI 工具与视觉实验。
+AI动画、镜头设计、
+短片制作与影像实验。
 </p>
 
 </div>
@@ -366,7 +269,54 @@ AI 工具与视觉实验。
 
 
 
+
+
+
+<section id="about">
+
+
+<h2 class="title">
+About Nocturne
+</h2>
+
+
+<div class="card">
+
+
+<p>
+
+Nocturne Studio 是一个探索 AI 与创意表达的新型工作室。
+
+<br><br>
+
+我们相信：
+
+<br>
+
+AI 不是替代创造者，
+而是开启新的叙事方式。
+
+<br><br>
+
+通过人工智能、动画与数字艺术，
+创造下一代故事体验。
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
 <section id="contact">
+
 
 <h2 class="title">
 Contact
@@ -375,10 +325,25 @@ Contact
 
 <div class="card">
 
+
+<h3>
+Nocturne Studio
+</h3>
+
+
+<p>
+AI Creative Studio
+</p>
+
+
+<br>
+
+
 <p>
 GitHub:
 NocturneStudio
 </p>
+
 
 </div>
 
@@ -387,11 +352,21 @@ NocturneStudio
 
 
 
+
+
 <footer>
+
 
 © 2026 Nocturne Studio
 
+<br>
+
+AI Creative Studio · Stories · Animation · Digital Art
+
+
 </footer>
+
+
 
 
 </body>
