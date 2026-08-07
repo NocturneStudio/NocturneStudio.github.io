@@ -752,3 +752,171 @@ section {
 
 
 }
+/* =========================
+   NOCTURNE HERO CINEMA v11
+========================= */
+
+
+.hero {
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+.hero-bg {
+
+    position:absolute;
+
+    inset:0;
+
+
+    background:
+
+    linear-gradient(
+        rgba(2,6,23,.45),
+        rgba(2,6,23,.9)
+    ),
+
+    url("../assets/nocturne-garden.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+
+    filter:
+
+    saturate(.8);
+
+
+    z-index:-2;
+
+
+    animation:
+
+    breathe 18s infinite alternate;
+
+}
+
+
+
+@keyframes breathe {
+
+
+from {
+
+    transform:scale(1);
+
+}
+
+
+to {
+
+    transform:scale(1.08);
+
+}
+
+
+}
+
+
+
+
+/* moon glow */
+
+
+.moon {
+
+
+    width:180px;
+
+    height:180px;
+
+
+    border-radius:50%;
+
+
+    position:absolute;
+
+
+    top:-80px;
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(255,255,255,.9),
+        rgba(255,255,255,.1) 60%,
+        transparent 70%
+    );
+
+
+    filter:
+
+    blur(8px);
+
+
+    opacity:.8;
+
+
+}
+
+
+
+
+
+.hero-content {
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+.hero h1 {
+
+
+    animation:
+
+    titleFade 2s ease forwards;
+
+
+}
+
+
+
+@keyframes titleFade {
+
+
+from {
+
+    opacity:0;
+
+    transform:
+    translateY(40px);
+
+}
+
+
+to {
+
+    opacity:1;
+
+    transform:
+    translateY(0);
+
+}
+
+
+}
